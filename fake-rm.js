@@ -86,9 +86,6 @@ async function main() {
   await sleep(300);
   console.log(`\n${C.red}${C.bold}  [ СИСТЕМА УНИЧТОЖЕНА ]${C.reset}\n`);
   await sleep(800);
-
-  console.log(`${C.green}${C.bold}  HA-HA! ЭТО БЫЛА ШУТКА 😄${C.reset}`);
-  console.log(`${C.cyan}  Реально ничего не удалено. Твой компьютер в безопасности!${C.reset}\n`);
 }
 
 main();
