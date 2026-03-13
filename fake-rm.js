@@ -42,12 +42,12 @@ async function main() {
   await typeText(`${C.green}user@linux:~$ ${C.reset}sudo rm -rf /*\n`, 60);
   await sleep(800);
 
-  await typeText(`${C.yellow}[sudo] пароль для user: ${C.reset}`, 50);
+  await typeText(`${C.yellow}[sudo] password for user: ${C.reset}`, 50);
   await sleep(400);
   await typeText("••••••••\n", 150);
   await sleep(600);
 
-  console.log(`\n${C.red}${C.bold}⚠  ВНИМАНИЕ: Начато удаление корневой файловой системы...${C.reset}\n`);
+  console.log(`\n${C.red}${C.bold}⚠  WARNING: Deleting root filesystem...${C.reset}\n`);
   await sleep(800);
 
   let deleted = 0;
@@ -73,18 +73,18 @@ async function main() {
   console.log(`${C.reset}`);
 
   await sleep(500);
-  console.log(`${C.bgRed}${C.white}${C.bold}  КРИТИЧЕСКАЯ ОШИБКА СИСТЕМЫ. НЕВОЗМОЖНО НАЙТИ /bin/sh  ${C.reset}`);
+  console.log(`${C.bgRed}${C.white}${C.bold}  CRITICAL ERROR: Unable to locate /bin/sh  ${C.reset}`);
   await sleep(400);
-  console.log(`${C.red}  Удалено файлов: ${files.length}${C.reset}`);
-  console.log(`${C.red}  Удалено каталогов: ${Math.floor(files.length * 2.4)}${C.reset}`);
-  console.log(`${C.dim}  Освобождено места: 247.3 GB${C.reset}`);
+  console.log(`${C.red}  Files removed: ${files.length}${C.reset}`);
+  console.log(`${C.red}  Directories removed: ${Math.floor(files.length * 2.4)}${C.reset}`);
+  console.log(`${C.dim}  Freed space: 247.3 GB${C.reset}`);
   await sleep(600);
   console.log(`\n${C.yellow}${C.bold}  Kernel panic - not syncing: VFS: Unable to mount root fs on unknown-block(0,0)${C.reset}`);
   await sleep(400);
   console.log(`${C.dim}  CPU: 0 PID: 1 Comm: init Not tainted 5.15.0-generic #1${C.reset}`);
   console.log(`${C.dim}  Hardware name: Generic x86_64${C.reset}`);
   await sleep(300);
-  console.log(`\n${C.red}${C.bold}  [ СИСТЕМА УНИЧТОЖЕНА ]${C.reset}\n`);
+  console.log(`\n${C.red}${C.bold}  [ SYSTEM DESTROYED ]${C.reset}\n`);
   await sleep(800);
 }
 
